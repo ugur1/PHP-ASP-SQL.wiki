@@ -1,0 +1,3 @@
+ASYA KIRTASİYE TÜEKİYENİN EN BÜYÜK İHTALAT VE İHRACAT YAPAN TOPTAN KIRTASİYESİDİR.****
+
+WEB SİTE :www.asyatoptankırtasiye.com
